@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App | Prodigy InfoTech</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="weather-card">
+
+            <h1>🌦 Weather App</h1>
+
+            <div class="search-box">
+                <input type="text" id="cityInput" placeholder="Enter City Name">
+                <button id="searchBtn">Search</button>
+            </div>
+
+            <div class="weather-info">
+
+                <img id="weatherIcon"
+                    src="https://cdn-icons-png.flaticon.com/512/1163/1163661.png"
+                    alt="Weather">
+
+                <h2 id="city">City Name</h2>
+
+                <h1 id="temperature">--°C</h1>
+
+                <p id="condition">Weather Condition</p>
+
+            </div>
+                        <div class="details">
+
+                <div class="detail-card">
+                    <h3>💧 Humidity</h3>
+                    <p id="humidity">--%</p>
+                </div>
+
+                <div class="detail-card">
+                    <h3>🌬 Wind Speed</h3>
+                    <p id="wind">-- km/h</p>
+                </div>
+
+            </div>
+
+            <div class="location-btn">
+                <button id="locationBtn">
+                    📍 Use Current Location
+                </button>
+            </div>
+
+            <div id="errorMessage"></div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
